@@ -1,0 +1,11 @@
+{
+  "name": "dashboard-operacional-jnd",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "type": "module"
+}
