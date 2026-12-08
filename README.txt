@@ -1,0 +1,1 @@
+Publique index.html na Vercel. Site estatico, sem banco de dados ou login proprio. Configure protecao de acesso se necessario.
